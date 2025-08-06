@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
         //削除ボタン
         const delete_button = document.createElement('p');
         delete_button.setAttribute('id', task_count);
+        delete_button.setAttribute('class', "delete");
 
         //ブラウザのセッションストレージに保存
         sessionStorage.setItem(task_count, input_task.value);
