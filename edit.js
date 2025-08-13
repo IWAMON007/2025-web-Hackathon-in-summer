@@ -8,7 +8,10 @@ document.addEventListener('DOMContentLoaded', () => {
     edit_task.value = current_task;
 
     edit_button.addEventListener('click', () => {
-        const input_task = edit_task.value;
+        if (input_task.trim() === "") {
+            alert("入力は必須です。");
+            return;
+        }
 
         sessionStorage.setItem(task_id, input_task);
         sessionStorage.removeItem('edit_task_id');
