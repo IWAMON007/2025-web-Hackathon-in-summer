@@ -46,7 +46,6 @@ function indexTaskList(task_id_list) {
             
             //選択したタスクの要素を削除
             document.getElementById(delete_task_id).remove();
-            document.getElementById(`edit-${delete_task_id}`).remove();
             event.currentTarget.remove();
         });
 
@@ -62,9 +61,11 @@ function getCurrentTaskIdList () {
     let current_task_id_list = sessionStorage.getItem('task_id_list');
     current_task_id_list = current_task_id_list.split(".");
 
-    for (let i=0; i<current_task_id_list.length; i++) {
-        current_task_id_list[i] = parseInt(current_task_id_list[i]);
-    }
+    // for (let i=0; i<current_task_id_list.length; i++) {
+    //     current_task_id_list[i] = parseInt(current_task_id_list[i]);
+    // }
+
+    console.log(current_task_id_list);
 
     return current_task_id_list;
 
@@ -149,7 +150,6 @@ document.addEventListener('DOMContentLoaded', () => {
             
             //選択したタスクの要素を削除
             document.getElementById(delete_task_id).remove();
-            document.getElementById(`edit-${delete_task_id}`).remove();
             event.currentTarget.remove();
         });
         
